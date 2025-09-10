@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Biodata Card — White & Pink Theme</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(180deg,#fff,#fff8fb);
+      display:flex;
+      justify-content:center;
+      padding:20px;
+    }
+    .preview{
+      max-width:700px;
+      border-radius:16px;
+      padding:22px;
+      background:#fff;
+      box-shadow:0 16px 40px rgba(43,36,48,0.06);
+      border:1px solid rgba(255,162,190,0.08);
+    }
+    .card-top{display:flex;gap:18px;align-items:center}
+    .avatar{
+      width:100px;height:100px;border-radius:16px;overflow:hidden;
+      background:linear-gradient(135deg,#ffd3ec,#ff9bb3);
+      display:flex;align-items:center;justify-content:center;
+    }
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    .name-block{flex:1}
+    .name-block h1{margin:0;font-size:20px}
+    .meta{color:#7b6b7f;font-size:13px}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .tag{background:linear-gradient(90deg, rgba(255,153,184,0.12), rgba(255,209,236,0.12));padding:6px 10px;border-radius:999px;font-weight:600;font-size:13px;color:#bf4c79}
+
+    .section{margin-top:18px;padding-top:12px;border-top:1px dashed rgba(220,190,210,0.45)}
+    .section h3{margin:0 0 10px;font-size:15px}
+    .section p{margin:0;color:#4b3e4a;font-size:14px;line-height:1.6}
+
+    .projects ul{margin:0;padding-left:18px;color:#4b3e4a;font-size:14px}
+    .projects li{margin-bottom:8px}
+
+    .skills{display:flex;flex-direction:column;gap:10px}
+    .skill{display:flex;align-items:center;gap:8px}
+    .skill-name{width:80px;font-size:13px;color:#7b6b7f}
+    .bar{height:8px;background:#ffd3ec;border-radius:999px;flex:1;position:relative;overflow:hidden}
+    .bar > i{position:absolute;left:0;top:0;height:100%;border-radius:999px;background:linear-gradient(90deg,#ff7fb0,#ff547f);}
+  </style>
+</head>
+<body>
+  <div class="preview">
+    <div class="card-top">
+      <div class="avatar">
+        <img src="myphoto.jpg" alt="My Photo">
+      </div>
+      <div class="name-block">
+        <h1>A M Sumalini</h1>
+        <div class="meta">Student — KCG College of Technology, B.E. CSE (2nd Year)</div>
+        <div class="tags">
+          <div class="tag">Creative</div>
+          <div class="tag">Curious</div>
+          
+          <div class="tag">Innovative</div>
+          <div class="tag">Confident</div>
+          <div class="tag">Humble</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>About</h3>
+      <p>
+        I am currently pursuing my B.E. in Computer Science and Engineering at KCG College of Technology, where I am in my second year. 
+        I have a strong passion for technology, problem-solving, and building innovative solutions that make a difference in people’s lives. 
+        I am constantly exploring new fields in software development, web technologies, and emerging areas. 
+        My goal is to grow as a versatile developer while contributing to impactful projects, collaborating with peers, and continuously improving my technical and creative skills.
+      </p>
+    </div>
+
+    <div class="section projects">
+      <h3>Projects</h3>
+      <ul>
+        <li><b>Elle</b> — A website to manage all women based activities.</li>
+        <li><b>Personal Expense Tracker</b> — A website built with HTML, CSS, and JavaScript to manage daily budgets.</li>
+        <li><b>Smart irrigation system</b> — Idea pitched for hardware prototype.</li>
+        <li><b>swapwatt</b> — Idea-battery swap for ev vechicles.</li>
+      </ul>
+    </div>
+    <div class="section">
+  <h3>Technical Skills</h3>
+  <div class="skills">
+    <div class="skill">
+      <div class="skill-name">C</div>
+      <div class="bar"><i style="width:70%"></i></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">Website designing</div>
+      <div class="bar"><i style="width:80%"></i></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">Python</div>
+      <div class="bar"><i style="width:70%"></i></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">HTML/CSS</div>
+      <div class="bar"><i style="width:85%"></i></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">Presentation</div>
+      <div class="bar"><i style="width:90%"></i></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">MySQL</div>
+      <div class="bar"><i style="width:90%"></i></div>
+    </div>
+  </div>
+
+
+    <div class="section">
+      <h3>Education & Contact</h3>
+      <p>B.E. Computer Science and Engineering — KCG College of Technology (2nd Year)</p>
+      <p style="color:#7b6b7f;font-size:13px">sumalini1229@gmiailcom • +91 9363206119 • Chennai</p>
+    </div>
+  </div>
+</body>
+</html>
